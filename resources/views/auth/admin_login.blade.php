@@ -16,7 +16,7 @@
     <!-- Fav Icon -->
     <link rel="shortcut icon" href="{{ asset('path/to/favicon.ico') }}" type="image/x-icon">
     <!-- Page Title -->
-    <title>Login | Admin</title>
+    <title>Login | Admin logs</title>
     <!-- StyleSheets -->
     <link rel="stylesheet" href="{{ asset('admin/assets/css/dashlite.css?ver=2.4.0') }}">
     <link rel="stylesheet" href="{{ asset('admin/scss/sweetalert.css') }}">
